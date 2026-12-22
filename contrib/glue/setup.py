@@ -24,7 +24,7 @@ setup(
     py_modules=['glue'],
     platforms='any',
     install_requires=[
-        'Pillow==1.7.8'
+        'Pillow==13.0.0'
     ],
     classifiers=[
         'Development Status :: 4 - Beta',
